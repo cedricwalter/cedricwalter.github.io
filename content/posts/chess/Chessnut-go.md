@@ -105,6 +105,7 @@ After weeks of tossing the Chessnut Go in and out of bags and playing on everyth
 
 * **The Board Surface:** The matte finish resists fingerprints and micro-scratches much better than glossy plastic would. The four thin rubber feet on the underside still grip smooth tables reliably without peeling.
 * **The Pieces & Felts:** The plastic pieces themselves are virtually indestructible, though the tiny felt pads on the bottom are magnets for café table crumbs and pocket lint. Give them a quick wipe before packing them into the pouches so debris doesn't scratch the board's surface inside the case.
+* **Battery Longevity:** Because the internal battery is permanently sealed and non-replaceable, basic lithium care matters if you want the board to last for years. Avoid leaving it stored at 0% charge for months or baking inside a hot car, as replacing the cell requires prying open a glued 4 mm casing. I dont like this at all, most of my gadget has a port to replace the Lipo!
 
 ---
 

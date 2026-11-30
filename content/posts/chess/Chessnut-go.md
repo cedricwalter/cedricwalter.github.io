@@ -4,14 +4,14 @@ date: 2026-11-30T15:11:00+01:00
 draft: false
 tags: ["chess", "tech-review", "chessnut-go", "e-board", "hardware"]
 categories: ["Reviews", "Chess"]
-summary: "An honest, long-form review of the Chessnut Go electronic chessboard after buying it with my own money—covering build quality, magnets, study workflows, durability, competitors, and where it falls short."
+summary: "An honest, long-form review of the Chessnut Go electronic chessboard after buying it with my own money, covering build quality, magnets, study workflows, durability, competitors, and where it falls short."
 ---
 
 I love playing chess, and like most modern players, I spend way too much time staring at a 2D screen on Chess.com and Lichess. For years, I wanted an electronic chessboard that bridged the gap between online play and tactile, over-the-board chess. The problem? Almost every smart board on the market is either massive, wildly expensive, or looks like a piece of furniture you would never dare throw into a backpack.
 
-When Chessnut released the **Chessnut Go**, I decided to pull the trigger and buy one with my own money. No review unit, no sponsorship—just my own cash on the line hoping to solve my coffee-shop and commute chess addiction. 
+When Chessnut released the **Chessnut Go**, I decided to pull the trigger and buy one with my own money. No review unit, no sponsorship, just my own cash on the line hoping to solve my coffee-shop and commute chess addiction. 
 
-The moment that really sold me on keeping it happened during a rainy **10+0 rapid** session at a packed neighborhood café. I was down an exchange in a messy middlegame, my phone was sitting face-down in airplane mode so I wouldn't get distracted, and I had a single green LED guiding my opponent's moves. Right as I lined up a sneaky back-rank tactic, the barista swung a tray past my table and clipped the corner of my board. Half the pieces rattled, one knight leaned precariously, and for a split second I braced myself to ruin a game I'd spent twenty minutes building. Instead, the light magnetic grip kept everything on its square, the board's full piece recognition registered my re-centered pieces without hiccup, and I played the winning move—blundering nothing on the board or the clock. That single moment captured why a tiny, portable smart board beats staring at a glass screen when you actually want to think.
+The moment that really sold me on keeping it happened during a rainy **10+0 rapid** session at a packed neighborhood café. I was down an exchange in a messy middlegame, my phone was sitting face-down in airplane mode so I wouldn't get distracted, and I had a single green LED guiding my opponent's moves. Right as I lined up a sneaky back-rank tactic, the barista swung a tray past my table and clipped the corner of my board. Half the pieces rattled, one knight leaned precariously, and for a split second I braced myself to ruin a game I'd spent twenty minutes building. Instead, the light magnetic grip kept everything on its square, the board's full piece recognition registered my re-centered pieces without hiccup, and I played the winning move, blundering nothing on the board or the clock. That single moment captured why a tiny, portable smart board beats staring at a glass screen when you actually want to think.
 
 After putting dozens of hours into blitz, rapid, and bot games on this thing, here is my honest, unfiltered take on whether the Chessnut Go actually lives up to the hype.
 
@@ -39,7 +39,7 @@ Let’s talk numbers first, because the form factor is the entire reason this bo
 
 ### The Compromises
 Because it is only 4 mm thick and built for travel, there are trade-offs:
-* **Plastic Construction:** This is not a luxury walnut and maple centerpiece. Both the board and the pieces are plastic. They feel solid and well-machined—not cheap dollar-store plastic—but don't expect weighted wooden tournament heft.
+* **Plastic Construction:** This is not a luxury walnut and maple centerpiece. Both the board and the pieces are plastic. They feel solid and well-machinednot cheap dollar-store plastic, but don't expect weighted wooden tournament heft.
 * **Board Contrast:** The matte finish on the playing surface is great for preventing glare, though the contrast between the light and dark squares is a bit muted. Under dim lighting, you have to pay slightly closer attention to the board.
 * **Single LEDs:** Each square has a single green LED dot to indicate opponent moves. It works well indoors and responds instantaneously, though it can wash out a bit if you are sitting outside in bright, direct sunlight.
 
@@ -51,7 +51,7 @@ One of the biggest selling points of a travel board is magnetic adhesion. Chessn
 
 In real-world testing, **the magnets are well-calibrated for actual play, not stunt tricks.** 
 
-If you are sitting on a train, an airplane, or a bumpy car ride, the pieces won't slide around from normal vibrations. The slight magnetic pull gives the lightweight plastic pieces a really satisfying "snap" when you set them down. However, if you violently shake the board or turn it upside down, pieces will fall. Honestly, I prefer it this way—if the magnets were much stronger, sliding pieces during a 3-minute blitz game would feel clunky and exhausting.
+If you are sitting on a train, an airplane, or a bumpy car ride, the pieces won't slide around from normal vibrations. The slight magnetic pull gives the lightweight plastic pieces a really satisfying "snap" when you set them down. However, if you violently shake the board or turn it upside down, pieces will fall. Honestly, I prefer it this way, if the magnets were much stronger, sliding pieces during a 3-minute blitz game would feel clunky and exhausting.
 
 ---
 
@@ -75,7 +75,7 @@ It is nowhere near as loud as slamming heavy weighted tournament pieces onto a w
 
 With **27.5 mm squares**, the Chessnut Go is undeniably compact. 
 
-For **solo play**—meaning playing online against humans on Lichess/Chess.com or grinding against bots—the size is near perfection. It fits effortlessly on a cramped coffee shop table, an airplane tray table, or on your lap on the couch. I have adult-sized hands and have zero issues moving pieces cleanly without knocking over neighboring pawns.
+For **solo play**, meaning playing online against humans on Lichess/Chess.com or grinding against bots, the size is near perfection. It fits effortlessly on a cramped coffee shop table, an airplane tray table, or on your lap on the couch. I have adult-sized hands and have zero issues moving pieces cleanly without knocking over neighboring pawns.
 
 However, **for two-player over-the-board (OTB) games, it feels cramped.** Sitting face-to-face with another adult over a 9-inch board puts you well into each other's personal space. It works in a pinch at a pub or on a flight, and the built-in offline PGN recording (just hold the `+` button to save games without a phone) is brilliant, just don't expect it to replace a full-sized club board at home.
 
@@ -101,7 +101,7 @@ Hardware means nothing if the software locks you into a walled garden. Fortunate
 
 ## Long-Term Durability Check
 
-After weeks of tossing the Chessnut Go in and out of bags and playing on everything from gritty café tables to park benches, it has held up surprisingly well—with two minor caveats:
+After weeks of tossing the Chessnut Go in and out of bags and playing on everything from gritty café tables to park benches, it has held up surprisingly well, with two minor caveats:
 
 * **The Board Surface:** The matte finish resists fingerprints and micro-scratches much better than glossy plastic would. The four thin rubber feet on the underside still grip smooth tables reliably without peeling.
 * **The Pieces & Felts:** The plastic pieces themselves are virtually indestructible, though the tiny felt pads on the bottom are magnets for café table crumbs and pocket lint. Give them a quick wipe before packing them into the pouches so debris doesn't scratch the board's surface inside the case.
@@ -143,7 +143,7 @@ Buying the Chessnut Go was easily one of my favorite chess purchases in years. A
 * You want an affordable entry point into smart chessboards without sacrificing piece recognition.
 
 **Skip it if:**
-* You want a luxury wooden centerpiece for your living room—look at the **Chessnut Air+** or **Pro** instead.
+* You want a luxury wooden centerpiece for your living room, look at the **Chessnut Air+** or **Pro** instead.
 * Your primary use case is playing long classical games face-to-face with a friend.
 
-For me, the best chessboard is the one you actually use. Because the Chessnut Go slips effortlessly into my daily bag, I’m playing more focused, screen-free chess than I have in years—and that makes it worth every penny.
+For me, the best chessboard is the one you actually use. Because the Chessnut Go slips effortlessly into my daily bag, I’m playing more focused, screen-free chess than I have in years, and that makes it worth every penny.
